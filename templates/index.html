@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PostVibe | AI Social Media Generator</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-magic"></i>
+                <span>PostVibe</span>
+            </div>
+            <h1>Transform Specs into <span>Viral Content</span></h1>
+            <p>Generate high-converting social media posts for any platform in seconds.</p>
+        </header>
+
+        <main>
+            <section class="generator-card">
+                <form id="generator-form">
+                    <div class="input-group">
+                        <label for="product_specs">Product Specifications</label>
+                        <textarea id="product_specs" name="product_specs"
+                            placeholder="e.g. 5000mAh battery, 16GB RAM, 4K Display..." required></textarea>
+                    </div>
+
+                    <div class="row">
+                        <div class="input-group">
+                            <label for="target_audience">Target Audience</label>
+                            <input type="text" id="target_audience" name="target_audience"
+                                placeholder="e.g. Tech Enthusiasts, Small Biz Owners" required>
+                        </div>
+                        <div class="input-group">
+                            <label for="brand_tone">Brand Tone</label>
+                            <input type="text" id="brand_tone" name="brand_tone"
+                                placeholder="e.g. Professional, Witty, Brutally Honest" required>
+                        </div>
+                    </div>
+
+                    <button type="submit" id="generate-btn">
+                        <span>Generate Magic</span>
+                        <i class="fas fa-sparkles"></i>
+                    </button>
+                </form>
+            </section>
+
+            <section id="results" class="results-container hidden">
+                <div class="tagline-banner">
+                    <span class="label">Bonus Tagline</span>
+                    <h2 id="result-tagline">Loading...</h2>
+                </div>
+
+                <div class="posts-grid">
+                    <div class="post-card linkedin">
+                        <div class="card-header">
+                            <i class="fab fa-linkedin"></i>
+                            <span>LinkedIn</span>
+                            <button class="copy-btn" data-target="result-linkedin"><i class="far fa-copy"></i></button>
+                        </div>
+                        <div class="card-body" id="result-linkedin"></div>
+                    </div>
+
+                    <div class="post-card twitter">
+                        <div class="card-header">
+                            <i class="fab fa-twitter"></i>
+                            <span>Twitter / X</span>
+                            <button class="copy-btn" data-target="result-twitter"><i class="far fa-copy"></i></button>
+                        </div>
+                        <div class="card-body" id="result-twitter"></div>
+                    </div>
+
+                    <div class="post-card instagram">
+                        <div class="card-header">
+                            <i class="fab fa-instagram"></i>
+                            <span>Instagram</span>
+                            <button class="copy-btn" data-target="result-instagram"><i class="far fa-copy"></i></button>
+                        </div>
+                        <div class="card-body" id="result-instagram"></div>
+                    </div>
+                </div>
+            </section>
+
+            <div id="loader" class="loader-container hidden">
+                <div class="spinner"></div>
+                <p>AI is crafting your posts...</p>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 PostVibe AI. Powered by Groq & LangChain.</p>
+        </footer>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+
+</html>
